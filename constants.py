@@ -18,7 +18,7 @@ TCP_PORT = 9000
 UDP_PORT = 9001
 
 # Server
-HOST = get_local_ip()
+HOST = "192.168.171.178"
 BUFFER_SIZE = 4096
 MAX_CLIENTS = 10
 
